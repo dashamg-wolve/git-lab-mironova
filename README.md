@@ -44,3 +44,5 @@
 
 ссылка на 2 сертификат (Яндекс.Диск): https://disk.yandex.ru/i/y-x7pz4FUaRTRA
 
+---
+Страница проекта: https://dashamg-wolve.github.io/git-lab-mironova/
