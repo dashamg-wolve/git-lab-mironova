@@ -31,3 +31,16 @@
 
 2026
 
+---
+
+### Пройденные курсы
+
+курс: Основы Git и GitHub
+
+ссылка на 1 сертификат (Яндекс.Диск): https://disk.yandex.ru/i/GjmXIxPaXpMlUQ
+
+\
+курс: Система контроля версий. Git/Gitlab
+
+ссылка на 2 сертификат (Яндекс.Диск): https://disk.yandex.ru/i/y-x7pz4FUaRTRA
+
