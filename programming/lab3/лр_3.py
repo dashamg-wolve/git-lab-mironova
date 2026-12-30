@@ -64,3 +64,5 @@ elif e_f in phers(c_d[0],c_d[1]):
     print('NO')
 else:
     print('YES')
+
+print('hello!')
